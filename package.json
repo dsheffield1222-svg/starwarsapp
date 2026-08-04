@@ -1,0 +1,19 @@
+{
+  "name": "starwarsapp",
+  "version": "1.0.0",
+  "description": "simple star wars fetch app",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@faker-js/faker": "^10.5.0"
+  },
+  "dependencies": {
+    "axios": "^1.18.1"
+  }
+}
